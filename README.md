@@ -2,7 +2,10 @@
 
 <br>
 
-<!-- 동그란 이미지: 레포에 profile.png로 올리기 -->
+## 👋 About Me
+
+<br>
+
 <img src="./profile.png" width="150"/>
 
 <br>
